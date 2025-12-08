@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions - Koodi AI Automation Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-neutral-50">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <a href="index.html" class="flex items-center">
+                    <img src="assets/images/logo.png" alt="Koodi" class="h-10 md:h-12">
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-neutral-700 hover:text-black font-medium">Home</a>
+                    <div class="relative group">
+                        <button class="text-neutral-700 hover:text-black font-medium">Services</button>
+                        <div class="absolute left-0 mt-2 w-64 bg-white rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                            <a href="services/ai-automation.html" class="block px-6 py-3 hover:bg-neutral-50 rounded-t-xl">AI & Workflow Automation</a>
+                            <a href="services/integration-api.html" class="block px-6 py-3 hover:bg-neutral-50">System Integration & API</a>
+                            <a href="services/web-cms.html" class="block px-6 py-3 hover:bg-neutral-50">Web & CMS Modernization</a>
+                            <a href="services/digital-transformation.html" class="block px-6 py-3 hover:bg-neutral-50 rounded-b-xl">Digital Transformation</a>
+                        </div>
+                    </div>
+                    <a href="blog.html" class="text-neutral-700 hover:text-black font-medium">Case Studies</a>
+                    <a href="faq.html" class="text-black font-semibold border-b-2 border-[#F3BF00]">FAQ</a>
+                    <a href="contact.html" class="text-neutral-700 hover:text-black font-medium">Contact</a>
+                    <a href="contact.html" class="bg-[#F3BF00] text-black font-semibold px-6 py-3 rounded-xl shadow-md hover:brightness-110 transition">Book Consultation</a>
+                </div>
+                
+                <button id="mobile-menu-button" class="md:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden fixed inset-0 z-50 bg-white">
+        <div class="flex justify-between items-center p-4 border-b">
+            <img src="assets/images/logo.png" alt="Koodi" class="h-10">
+            <button id="close-menu-button" class="p-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+        <div class="p-4 space-y-4">
+            <a href="index.html" class="block text-lg py-2">Home</a>
+            <div class="space-y-2">
+                <p class="text-sm font-semibold text-neutral-500 uppercase">Services</p>
+                <a href="services/ai-automation.html" class="block text-lg py-2 pl-4">AI & Workflow Automation</a>
+                <a href="services/integration-api.html" class="block text-lg py-2 pl-4">System Integration & API</a>
+                <a href="services/web-cms.html" class="block text-lg py-2 pl-4">Web & CMS Modernization</a>
+                <a href="services/digital-transformation.html" class="block text-lg py-2 pl-4">Digital Transformation</a>
+            </div>
+            <a href="blog.html" class="block text-lg py-2">Case Studies</a>
+            <a href="faq.html" class="block text-lg font-semibold text-black py-2">FAQ</a>
+            <a href="contact.html" class="block text-lg py-2">Contact</a>
+            <a href="contact.html" class="block bg-[#F3BF00] text-black font-semibold px-6 py-3 rounded-xl text-center mt-4">Book Consultation</a>
+        </div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-white to-[#F3BF00]/20 py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center fade-in">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-6 leading-tight">
+                    Frequently Asked Questions
+                </h1>
+                <p class="text-lg md:text-xl text-neutral-700 mb-8">
+                    Find answers to common questions about AI workflow automation, business process automation services, and how Koodi can transform your operations.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Quick Navigation Section -->
+    <section class="py-8 bg-gradient-to-br from-neutral-50 to-white border-b border-neutral-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-xl md:text-2xl font-bold text-black mb-6 text-center">Jump to Topic</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <a href="#ai-automation" class="bg-gradient-to-br from-sky-50 to-cyan-50 rounded-2xl p-6 shadow-md hover:shadow-xl transition hover:scale-[1.05] text-center border-2 border-sky-100">
+                    <div class="w-12 h-12 bg-gradient-to-br from-sky-400 to-cyan-500 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-black mb-1">AI Automation</h3>
+                    <p class="text-sm text-neutral-600">15 questions</p>
+                </a>
+                
+                <a href="#web-cms" class="bg-gradient-to-br from-violet-50 to-purple-50 rounded-2xl p-6 shadow-md hover:shadow-xl transition hover:scale-[1.05] text-center border-2 border-violet-100">
+                    <div class="w-12 h-12 bg-gradient-to-br from-violet-400 to-purple-500 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-black mb-1">Web & CMS</h3>
+                    <p class="text-sm text-neutral-600">6 questions</p>
+                </a>
+                
+                <a href="#digital-transformation" class="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-2xl p-6 shadow-md hover:shadow-xl transition hover:scale-[1.05] text-center border-2 border-emerald-100">
+                    <div class="w-12 h-12 bg-gradient-to-br from-emerald-400 to-teal-500 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-black mb-1">Digital Transformation</h3>
+                    <p class="text-sm text-neutral-600">6 questions</p>
+                </a>
+                
+                <a href="#integration-api" class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl p-6 shadow-md hover:shadow-xl transition hover:scale-[1.05] text-center border-2 border-amber-100">
+                    <div class="w-12 h-12 bg-gradient-to-br from-amber-400 to-orange-500 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-black mb-1">Integration & API</h3>
+                    <p class="text-sm text-neutral-600">6 questions</p>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- AI Automation FAQs -->
+            <div id="ai-automation" class="mb-16 scroll-mt-24">
+                <h2 class="text-3xl md:text-4xl font-bold text-black mb-4 text-center">AI Workflow Automation</h2>
+                <p class="text-lg text-neutral-700 text-center mb-10 max-w-3xl mx-auto">
+                    Common questions about AI automation services, workflow tools, and intelligent business process automation.
+                </p>
+                
+                <div class="space-y-6">
+                    <!-- FAQ 1 -->
+                <div class="bg-gradient-to-br from-sky-50 via-white to-cyan-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-sky-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">How does AI workflow automation differ from traditional automation tools?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        AI workflow automation goes beyond rule-based processes. Traditional automation tools follow fixed instructions, while AI-powered workflow tools learn from data and adapt over time. This enables your business to automate complex tasks, enhance accuracy, and adapt to changing conditions without requiring constant manual updates.
+                    </p>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="bg-gradient-to-br from-violet-50 via-white to-purple-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-violet-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Can AI automation save my team time without hiring extra staff?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        Yes. Our AI automation services handle repetitive tasks, streamline approvals, and consolidate workflows to enhance efficiency.
+                    </p>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="bg-gradient-to-br from-emerald-50 via-white to-teal-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-emerald-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Do I need a dedicated IT team to use AI for business automation?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        No. Our AI integration services are designed for simplicity. We deploy, train, and support your team so you can implement AI-powered workflow tools without a full IT department.
+                    </p>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="bg-gradient-to-br from-rose-50 via-white to-pink-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-rose-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">How do you integrate an AI system with my existing tools, such as CRMs or CMS?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        We assess your existing systems and design custom AI solutions that connect your tools efficiently and effectively. Whether it's CRMs like Salesforce or HubSpot, or CMS platforms like WordPress and Drupal, our AI system integration ensures smooth data flow and unified workflows without disrupting daily operations.
+                    </p>
+                </div>
+                
+                <!-- FAQ 5 -->
+                <div class="bg-gradient-to-br from-amber-50 via-white to-orange-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-amber-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Do you offer custom AI solutions tailored to my business processes?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        Absolutely. Koodi specializes in custom AI solutions and end-to-end AI automation. We map your workflows, identify automation opportunities, and implement solutions that fit your unique business needs, whether for small business automation or enterprise-level operations.
+                    </p>
+                </div>
+                
+                <!-- FAQ 6 -->
+                <div class="bg-gradient-to-br from-indigo-50 via-white to-blue-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-indigo-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Can AI workflow automation work across multiple software platforms?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        Yes. Our AI integration tech supports cross-platform automation. You can connect CRMs, marketing platforms, accounting software, and project management tools into intelligent automation solutions that work together, eliminating manual data entry and reducing errors.
+                    </p>
+                </div>
+                
+                <!-- FAQ 7 -->
+                <div class="bg-gradient-to-br from-fuchsia-50 via-white to-purple-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-fuchsia-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">How long does it take to deploy AI automation solutions in a small business?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        Deployment depends on the complexity of your workflows. Most small businesses see AI-powered business automation operational within 2–6 weeks.
+                    </p>
+                </div>
+                
+                <!-- FAQ 8 -->
+                <div class="bg-gradient-to-br from-lime-50 via-white to-green-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-lime-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Do you provide training for my team to use AI-powered business automation effectively?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        Yes. Our collaborative approach includes hands-on training and documentation. Your team learns how to manage AI workflow automation, monitor dashboards, and use automation platforms to achieve consistent efficiency and better business outcomes.
+                    </p>
+                </div>
+                
+                <!-- FAQ 9 -->
+                <div class="bg-gradient-to-br from-cyan-50 via-white to-sky-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-cyan-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">What is the cost of implementing AI automation services for my business?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        Costs vary depending on the size of your business and the complexity of your workflows. Koodi provides custom AI solutions tailored to your budget, maximizing ROI. We focus on value-driven implementation so your investment directly saves time and reduces operational costs.
+                    </p>
+                </div>
+                
+                <!-- FAQ 10 -->
+                <div class="bg-gradient-to-br from-orange-50 via-white to-amber-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-orange-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">How do I calculate the ROI of AI-powered workflow tools?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        ROI can be measured by tracking time savings, reduced errors, and increased productivity. For example, automated client onboarding or reporting dashboards can free hours per week and cut manual labor costs, allowing you to redirect resources toward growth.
+                    </p>
+                </div>
+                
+                <!-- FAQ 11 -->
+                <div class="bg-gradient-to-br from-teal-50 via-white to-emerald-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-teal-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Are AI automation services worth it for small businesses with limited budgets?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        Yes. Our AI-driven small business automation solutions are designed to deliver maximum impact with minimal upfront investment. Even small teams can benefit from AI-powered workflow tools that streamline operations, reduce errors, and increase output.
+                    </p>
+                </div>
+                
+                <!-- FAQ 12 -->
+                <div class="bg-gradient-to-br from-purple-50 via-white to-fuchsia-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-purple-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Can AI digital transformation services provide measurable KPIs?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        Yes. Our AI digital transformation services track and measure KPIs such as workflow efficiency, task completion times, and error reduction. These metrics help your team see tangible improvements and continually optimize operations.
+                    </p>
+                </div>
+                
+                <!-- FAQ 13 -->
+                <div class="bg-gradient-to-br from-pink-50 via-white to-rose-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-pink-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Is my business data safe with AI system integration?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        Absolutely. All integrations comply with industry-standard data protection protocols, ensuring sensitive business and client information remains secure across AI-powered tools.
+                    </p>
+                </div>
+                
+                <!-- FAQ 14 -->
+                <div class="bg-gradient-to-br from-blue-50 via-white to-indigo-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-blue-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Do AI automation tools require constant monitoring by my team?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        No. Our intelligent automation solutions are designed to operate autonomously. While we provide oversight and optimization support, your team only needs to monitor exceptions or performance dashboards, saving significant time and effort.
+                    </p>
+                </div>
+                
+                <!-- FAQ 15 -->
+                <div class="bg-gradient-to-br from-yellow-50 via-white to-amber-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-yellow-100">
+                    <h3 class="text-xl md:text-2xl font-bold text-black mb-4">How does Koodi support businesses after the deployment of your AI automation system?</h3>
+                    <p class="text-neutral-700 leading-relaxed">
+                        We provide ongoing support, workflow optimization, and training to ensure your AI-powered tools remain effective. Our team monitors performance, implements improvements, and guides your team in leveraging AI integration tech for maximum efficiency and growth.
+                    </p>
+                </div>
+                </div>
+                
+                <!-- Back to Topics Link -->
+                <div class="mt-8 text-center">
+                    <a href="#" class="inline-flex items-center text-[#F3BF00] font-semibold hover:underline">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+                        </svg>
+                        Back to Topics
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Web & CMS Modernization FAQs -->
+            <div id="web-cms" class="mt-16 scroll-mt-24">
+                <h2 class="text-3xl md:text-4xl font-bold text-black mb-4 text-center">Web & CMS Modernization</h2>
+                <p class="text-lg text-neutral-700 text-center mb-10 max-w-3xl mx-auto">
+                    Your web modernization project shouldn't feel overwhelming. Let's address your questions about website and CMS modernization.
+                </p>
+                
+                <div class="space-y-6">
+                    <!-- Web FAQ 1 -->
+                    <div class="bg-gradient-to-br from-sky-50 via-white to-cyan-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-sky-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Can our current CMS handle automation?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Yes. We implement AI integration services that connect your existing platform with automation tools and business software, enhancing workflows without disruption.
+                        </p>
+                    </div>
+                    
+                    <!-- Web FAQ 2 -->
+                    <div class="bg-gradient-to-br from-violet-50 via-white to-purple-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-violet-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">What if we're not using Drupal?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            No problem. Our team creates custom AI solutions for any platform and ensures smooth AI system integration across your business tools.
+                        </p>
+                    </div>
+                    
+                    <!-- Web FAQ 3 -->
+                    <div class="bg-gradient-to-br from-emerald-50 via-white to-teal-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-emerald-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Will our site stay live during modernization?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Absolutely. Our process ensures zero downtime, so your customers and team experience no interruptions.
+                        </p>
+                    </div>
+                    
+                    <!-- Web FAQ 4 -->
+                    <div class="bg-gradient-to-br from-rose-50 via-white to-pink-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-rose-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Do you handle AI setup and integrations too?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Yes. We provide end-to-end AI automation, including AI consulting services, integration with your tools, and machine learning automation services.
+                        </p>
+                    </div>
+                    
+                    <!-- Web FAQ 5 -->
+                    <div class="bg-gradient-to-br from-amber-50 via-white to-orange-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-amber-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">How long does a modernization and automation project take?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Typical timelines depend on your system size and complexity, but we deliver AI-powered business automation efficiently with clear milestones.
+                        </p>
+                    </div>
+                    
+                    <!-- Web FAQ 6 -->
+                    <div class="bg-gradient-to-br from-indigo-50 via-white to-blue-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-indigo-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Can you train our team to manage automated workflows?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Yes. We provide training and support for your team to use AI-powered tools effectively and maintain intelligent automation solutions independently.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Back to Topics Link -->
+                <div class="mt-8 text-center">
+                    <a href="#" class="inline-flex items-center text-[#F3BF00] font-semibold hover:underline">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+                        </svg>
+                        Back to Topics
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Digital Transformation Advisory FAQs -->
+            <div id="digital-transformation" class="mt-16 scroll-mt-24">
+                <h2 class="text-3xl md:text-4xl font-bold text-black mb-4 text-center">Digital Transformation Advisory</h2>
+                <p class="text-lg text-neutral-700 text-center mb-10 max-w-3xl mx-auto">
+                    We know digital transformation raises questions. Our goal is to make every step transparent and actionable so you feel confident about moving forward.
+                </p>
+                
+                <div class="space-y-6">
+                    <!-- DT FAQ 1 -->
+                    <div class="bg-gradient-to-br from-sky-50 via-white to-cyan-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-sky-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">What's the difference between advisory and implementation?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Advisory defines the strategy, roadmap, and priorities for your digital transformation. Implementation executes that plan, connecting your tools, automating workflows, and training your team. You can choose advisory-only services or combine them with hands-on support.
+                        </p>
+                    </div>
+                    
+                    <!-- DT FAQ 2 -->
+                    <div class="bg-gradient-to-br from-violet-50 via-white to-purple-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-violet-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Do you work with existing tech stacks or recommend new ones?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            We evaluate your current tools first. Our team identifies gaps, opportunities for integration, and potential for automation. If upgrades or new platforms provide better efficiency or AI capabilities, we make clear, actionable recommendations.
+                        </p>
+                    </div>
+                    
+                    <!-- DT FAQ 3 -->
+                    <div class="bg-gradient-to-br from-emerald-50 via-white to-teal-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-emerald-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">How long does a transformation roadmap project take?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Roadmap projects typically take 4 to 8 weeks, depending on complexity. This includes discovery, audits, gap analysis, and detailed recommendations for your operations, workflows, and AI integrations.
+                        </p>
+                    </div>
+                    
+                    <!-- DT FAQ 4 -->
+                    <div class="bg-gradient-to-br from-rose-50 via-white to-pink-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-rose-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Can you help our team implement the roadmap afterward?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Yes. We provide full implementation support or fractional CTO services to ensure your systems are integrated and your team is confident using them.
+                        </p>
+                    </div>
+                    
+                    <!-- DT FAQ 5 -->
+                    <div class="bg-gradient-to-br from-amber-50 via-white to-orange-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-amber-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">What industries do you specialize in?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            We work with SMEs, service-based businesses, marketing and creative agencies, e-commerce brands, and scaling startups. Our expertise spans any organization seeking automation-ready, AI-powered operations.
+                        </p>
+                    </div>
+                    
+                    <!-- DT FAQ 6 -->
+                    <div class="bg-gradient-to-br from-indigo-50 via-white to-blue-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-indigo-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Do you offer ongoing CTO or retainer advisory support?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Yes. We offer flexible engagement models, including ongoing advisory, fractional CTO support, or project-based consulting, tailored to your team's needs and growth stage.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Back to Topics Link -->
+                <div class="mt-8 text-center">
+                    <a href="#" class="inline-flex items-center text-[#F3BF00] font-semibold hover:underline">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+                        </svg>
+                        Back to Topics
+                    </a>
+                </div>
+            </div>
+            
+            <!-- System Integration & API Engineering FAQs -->
+            <div id="integration-api" class="mt-16 scroll-mt-24">
+                <h2 class="text-3xl md:text-4xl font-bold text-black mb-4 text-center">System Integration & API Engineering</h2>
+                <p class="text-lg text-neutral-700 text-center mb-10 max-w-3xl mx-auto">
+                    We understand that system integration and operations engineering can feel complex. Our goal is to make it simple and transparent, so you know exactly what to expect.
+                </p>
+                
+                <div class="space-y-6">
+                    <!-- Integration FAQ 1 -->
+                    <div class="bg-gradient-to-br from-sky-50 via-white to-cyan-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-sky-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">What platforms can you integrate with my business tools?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            We connect CRMs, ERPs, e-commerce systems, payment processors, and project management tools. Our focus is seamless data flow across your stack.
+                        </p>
+                    </div>
+                    
+                    <!-- Integration FAQ 2 -->
+                    <div class="bg-gradient-to-br from-violet-50 via-white to-purple-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-violet-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Do you only support Drupal and Laravel?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Drupal and Laravel are our core areas of expertise, but we can also work with other systems that support API-based integration.
+                        </p>
+                    </div>
+                    
+                    <!-- Integration FAQ 3 -->
+                    <div class="bg-gradient-to-br from-emerald-50 via-white to-teal-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-emerald-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Are your integrations secure?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            Yes. Every integration is built with security in mind, including encrypted connections, secure user authentication, and continuous monitoring.
+                        </p>
+                    </div>
+                    
+                    <!-- Integration FAQ 4 -->
+                    <div class="bg-gradient-to-br from-rose-50 via-white to-pink-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-rose-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Can you repair integrations that are already failing?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            We can. Our team identifies weak points, fixes errors, and optimizes existing integrations to prevent future disruptions.
+                        </p>
+                    </div>
+                    
+                    <!-- Integration FAQ 5 -->
+                    <div class="bg-gradient-to-br from-amber-50 via-white to-orange-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-amber-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">Do you provide support after deployment?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            We provide ongoing monitoring, optimization, and support to maintain stable, automated operations for your business.
+                        </p>
+                    </div>
+                    
+                    <!-- Integration FAQ 6 -->
+                    <div class="bg-gradient-to-br from-indigo-50 via-white to-blue-50 rounded-3xl p-8 shadow-md hover:shadow-xl transition fade-in border-2 border-indigo-100">
+                        <h3 class="text-xl md:text-2xl font-bold text-black mb-4">How long does an integration project take?</h3>
+                        <p class="text-neutral-700 leading-relaxed">
+                            The timeline depends on the project scope. Most mid-sized system integrations are completed in 4 to 8 weeks, including testing and optimization.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Back to Topics Link -->
+                <div class="mt-8 text-center">
+                    <a href="#" class="inline-flex items-center text-[#F3BF00] font-semibold hover:underline">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+                        </svg>
+                        Back to Topics
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="py-16 md:py-24 bg-gradient-to-br from-[#F3BF00] to-yellow-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6">
+                Still Have Questions?
+            </h2>
+            <p class="text-lg text-black/80 mb-8">
+                Our team is here to help. Book a free consultation to discuss your specific automation needs and discover how AI can transform your business.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-black text-[#F3BF00] font-semibold px-8 py-4 rounded-xl shadow-lg hover:scale-105 transition">
+                    Book Your Free Consultation
+                </a>
+                <a href="services/ai-automation.html" class="bg-white text-black font-semibold px-8 py-4 rounded-xl shadow-lg hover:scale-105 transition">
+                    Learn About Our Services
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <img src="assets/images/logo.png" alt="Koodi" class="h-12 mb-4">
+                    <p class="text-neutral-400">AI automation and business process automation services that amplify your growth.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-neutral-400">
+                        <li><a href="services/ai-automation.html" class="hover:text-[#F3BF00] transition">AI & Workflow Automation</a></li>
+                        <li><a href="services/integration-api.html" class="hover:text-[#F3BF00] transition">System Integration & API</a></li>
+                        <li><a href="services/web-cms.html" class="hover:text-[#F3BF00] transition">Web & CMS Modernization</a></li>
+                        <li><a href="services/digital-transformation.html" class="hover:text-[#F3BF00] transition">Digital Transformation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-neutral-400">
+                        <li><a href="blog.html" class="hover:text-[#F3BF00] transition">Case Studies</a></li>
+                        <li><a href="faq.html" class="hover:text-[#F3BF00] transition">FAQ</a></li>
+                        <li><a href="contact.html" class="hover:text-[#F3BF00] transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Get Started</h4>
+                    <a href="contact.html" class="inline-block bg-[#F3BF00] text-black font-semibold px-6 py-3 rounded-xl shadow-md hover:brightness-110 transition">
+                        Book Consultation
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-neutral-800 pt-8 text-center text-neutral-400">
+                <p>&copy; 2025 Koodi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-[#F3BF00] text-black p-4 rounded-full shadow-lg hover:brightness-110 transition opacity-0 pointer-events-none z-50">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+    
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Back to Top Button functionality
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.style.opacity = '1';
+                backToTopButton.style.pointerEvents = 'auto';
+            } else {
+                backToTopButton.style.opacity = '0';
+                backToTopButton.style.pointerEvents = 'none';
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
+
